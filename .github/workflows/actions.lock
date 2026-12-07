@@ -15,6 +15,7 @@ workflows:
         - 'ruby/setup-ruby@v1.338.0'
     '.github/workflows/verify-lockfile.yml':
         - 'actions/checkout@v4.3.1'
+        - 'github/gh-actions-lock@verify/v0.5.1'
 dependencies:
     'actions/checkout@v4.2.2':
         ref: 'v4.2.2'
@@ -31,6 +32,11 @@ dependencies:
         commit: 'sha1-5bef64f19d7facfb25b37b414482c7164d639639'
         owner_id: 44036562
         repo_id: 200437066
+    'github/gh-actions-lock@verify/v0.5.1':
+        ref: 'verify/v0.5.1'
+        commit: 'sha1-5fa07d19c267d19e29f4341f10fdf7f516375038'
+        owner_id: 9919
+        repo_id: 1217640442
     'ruby/setup-ruby@v1.338.0':
         ref: 'v1.338.0'
         commit: 'sha1-b3aaceaef7e0ee231b499e7b5f49c03fc1d32199'
